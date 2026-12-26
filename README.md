@@ -12,6 +12,16 @@ Unofficial hobby project, not affiliated with any watch brand. Not yet confirmed
 | Heart | Classic + heart rate | <img src="qr/heart.png" width="180"> |
 | Battery | Classic + battery level | <img src="qr/battery.png" width="180"> |
 
+## Round-window version
+
+Inspired by the Amazfit Neo. Tap the upper part of the LCD to switch between steps, heart rate, calories and battery.
+
+![Round-window preview](preview-neo-style.png)
+
+<img src="qr/neo-style.png" width="180">
+
+## Install and build
+
 To install: in the Zepp app, open Profile > your watch > Developer Mode > scan, then scan one code.
 
 To build: run `npx @zeppos/zeus-cli build` in a folder under `source/`.
