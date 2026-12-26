@@ -1,1 +1,20 @@
-# retro-lcd-face
+# Retro LCD watch faces
+
+Simple 1990s-style LCD watch faces for the Amazfit Active 2 (Round, 466 × 466), each with an always-on display.
+Unofficial hobby project, not affiliated with any watch brand. Not yet confirmed on a real watch.
+
+![Preview](preview.png)
+
+| Version | Shows | Install |
+|---|---|---|
+| Classic | Weekday, date, time, seconds | <img src="qr/classic.png" width="180"> |
+| Steps | Classic + step count | <img src="qr/steps.png" width="180"> |
+| Heart | Classic + heart rate | <img src="qr/heart.png" width="180"> |
+| Battery | Classic + battery level | <img src="qr/battery.png" width="180"> |
+
+To install: in the Zepp app, open Profile > your watch > Developer Mode > scan, then scan one code.
+
+To build: run `npx @zeppos/zeus-cli build` in a folder under `source/`.
+
+LCD digits: [DSEG](https://github.com/keshikan/DSEG) font, SIL Open Font License (see `DSEG-LICENSE.txt`).
+Lettering: Inter, SIL Open Font License.
