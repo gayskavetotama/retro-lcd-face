@@ -28,6 +28,14 @@ The round-window face redrawn for a round screen. The ring around the icon shows
 
 <img src="qr/neo-round.png" width="180">
 
+## Full-round Pro version
+
+Adds labels, dividers, status icons, a goal-reached runner and a richer always-on screen.
+
+![Full-round Pro preview](preview-neo-round-pro.png)
+
+<img src="qr/neo-round-pro.png" width="180">
+
 ## F-91W smart version
 
 Fan-made for personal use. CASIO and F-91W are trademarks of Casio Computer Co., Ltd., which has no connection with this project.
