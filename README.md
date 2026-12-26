@@ -20,6 +20,14 @@ Inspired by the Amazfit Neo. Tap the upper part of the LCD to switch between ste
 
 <img src="qr/neo-style.png" width="180">
 
+## F-91W smart version
+
+Fan-made for personal use. CASIO and F-91W are trademarks of Casio Computer Co., Ltd., which has no connection with this project.
+
+![F-91W smart preview](preview-f91w-smart.png)
+
+<img src="qr/f91w-smart.png" width="180">
+
 ## Install and build
 
 To install: in the Zepp app, open Profile > your watch > Developer Mode > scan, then scan one code.
