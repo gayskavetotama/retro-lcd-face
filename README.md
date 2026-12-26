@@ -20,6 +20,14 @@ Inspired by the Amazfit Neo. Tap the upper part of the LCD to switch between ste
 
 <img src="qr/neo-style.png" width="180">
 
+## Full-round version
+
+The round-window face redrawn for a round screen. The ring around the icon shows progress. Tap the upper half to change the data.
+
+![Full-round preview](preview-neo-round.png)
+
+<img src="qr/neo-round.png" width="180">
+
 ## F-91W smart version
 
 Fan-made for personal use. CASIO and F-91W are trademarks of Casio Computer Co., Ltd., which has no connection with this project.
